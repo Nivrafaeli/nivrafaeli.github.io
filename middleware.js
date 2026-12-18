@@ -1,7 +1,7 @@
 // Device gate for the kids board.
 // A device is approved once, by the approval link or by typing the device code on the page that
 // unapproved devices see. Approval stores a long-lived signed cookie; every other request without it
-// gets that page and nothing from the site. The code and the signing secret live only in Vercel's
+// gets that page and nothing from the site. The widgets send the device value in the x-kb-dev header. The code and the signing secret live only in Vercel's
 // environment (KIDS_DEVICE_CODE, KIDS_COOKIE_SECRET). Changing the secret signs every device out.
 import { next } from '@vercel/functions';
 
@@ -48,7 +48,10 @@ function readCookie(req, name) {
 }
 async function approved(req) {
   if ((process.env.KIDS_COOKIE_SECRET || '').length < 32) return false;
-  return same(readCookie(req, COOKIE), await deviceValue());
+  const dev = await deviceValue();
+  // Browsers send the approval cookie. The kids' Scriptable widgets can't share Safari's cookies,
+  // so they send the same device value in this header instead.
+  return same(readCookie(req, COOKIE), dev) || same(req.headers.get('x-kb-dev') || '', dev);
 }
 async function approve(to) {
   const target = START[to] || '/kids/';
