@@ -501,6 +501,17 @@ function renderWeek(){
 function showWeek(){wkMon=monOf(now().date);renderWeek();setView("weekv");if(!WEEKWX)loadWeekWeather();}
 
 // ---- v4: 📬 messages from family (unread mail in rafaeli.ben1@gmail.com, read by the Ben diary script via the Gmail API) ----
+// One-time move from the old address: #import=<base64url JSON {k: mail key, d: diary}>. The fragment never reaches a server.
+// Imported entries never send mail by themselves (sendTo cleared), and an existing mail key is never replaced.
+(function(){var m=/^#import=([A-Za-z0-9_-]+)$/.exec(location.hash);if(!m)return;
+ try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+ try{var s=m[1].replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";
+  var o=JSON.parse(decodeURIComponent(escape(atob(s))));
+  if(o&&typeof o.k==="string"&&o.k&&!localStorage.getItem("ben-mail-key"))localStorage.setItem("ben-mail-key",o.k);
+  if(o&&Array.isArray(o.d)&&o.d.length){var a=getDiary(),ids={};a.forEach(function(e){ids[e.id]=1;});
+   o.d.forEach(function(e){if(e&&typeof e==="object"&&e.id&&typeof e.txt==="string"&&!ids[e.id]){e.sendTo=[];a.push(e);ids[e.id]=1;}});
+   a.sort(function(x,y){return (x.ts||0)-(y.ts||0);});putDiary(a);}
+ }catch(e){}})();
 (function(){var k=q.get("mailkey");if(k){try{localStorage.setItem("ben-mail-key",k);}catch(e){}
  try{var u=new URL(location.href);u.searchParams.delete("mailkey");history.replaceState(null,"",u.pathname+(u.search||"")+u.hash);}catch(e){}}})();
 function mailKey(){var k="";try{k=localStorage.getItem("ben-mail-key")||"";}catch(e){}return k||BEN_MAIL_KEY||"";}
