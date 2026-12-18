@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T19:49:26+01:00",
+ "generated": "2026-12-18T12:45:00+01:00",
  "timezone": "Europe/Berlin",
  "location": {
   "name": "München",
@@ -7,111 +7,11 @@
   "lon": 11.575
  },
  "source": "Google Calendar נועם/בן + openholidaysapi.org (DE-BY)",
+ "kid": "ben",
  "days": [
   {
-   "date": "2026-11-23",
-   "date_txt": "יום שני, 23 בנובמבר",
-   "day_short": "שני",
-   "banners": [],
-   "holiday": false,
-   "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "kids": {
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מהגן",
-      "icon": "🚗"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "date_txt": "יום שלישי, 24 בנובמבר",
-   "day_short": "שלישי",
-   "banners": [],
-   "holiday": false,
-   "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "kids": {
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מהגן",
-      "icon": "🚗"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "date_txt": "יום רביעי, 25 בנובמבר",
-   "day_short": "רביעי",
-   "banners": [],
-   "holiday": false,
-   "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "kids": {
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מהגן",
-      "icon": "🚗"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "date_txt": "יום חמישי, 26 בנובמבר",
-   "day_short": "חמישי",
-   "banners": [],
-   "holiday": false,
-   "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "kids": {
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "event",
-      "time": "15:30",
-      "title": "קורס סקייטבורד 🛹",
-      "loc": "Skateschule München"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-27",
-   "date_txt": "יום שישי, 27 בנובמבר",
+   "date": "2026-12-18",
+   "date_txt": "יום שישי, 18 בדצמבר",
    "day_short": "שישי",
    "banners": [],
    "holiday": false,
@@ -135,8 +35,8 @@
    }
   },
   {
-   "date": "2026-11-28",
-   "date_txt": "שבת, 28 בנובמבר",
+   "date": "2026-12-19",
+   "date_txt": "יום שבת, 19 בדצמבר",
    "day_short": "שבת",
    "banners": [],
    "holiday": false,
@@ -148,8 +48,8 @@
    }
   },
   {
-   "date": "2026-11-29",
-   "date_txt": "יום ראשון, 29 בנובמבר",
+   "date": "2026-12-20",
+   "date_txt": "יום ראשון, 20 בדצמבר",
    "day_short": "ראשון",
    "banners": [],
    "holiday": false,
@@ -161,8 +61,8 @@
    }
   },
   {
-   "date": "2026-11-30",
-   "date_txt": "יום שני, 30 בנובמבר",
+   "date": "2026-12-21",
+   "date_txt": "יום שני, 21 בדצמבר",
    "day_short": "שני",
    "banners": [],
    "holiday": false,
@@ -186,8 +86,8 @@
    }
   },
   {
-   "date": "2026-12-01",
-   "date_txt": "יום שלישי, 1 בדצמבר",
+   "date": "2026-12-22",
+   "date_txt": "יום שלישי, 22 בדצמבר",
    "day_short": "שלישי",
    "banners": [],
    "holiday": false,
@@ -211,8 +111,8 @@
    }
   },
   {
-   "date": "2026-12-02",
-   "date_txt": "יום רביעי, 2 בדצמבר",
+   "date": "2026-12-23",
+   "date_txt": "יום רביעי, 23 בדצמבר",
    "day_short": "רביעי",
    "banners": [],
    "holiday": false,
@@ -236,22 +136,18 @@
    }
   },
   {
-   "date": "2026-12-03",
-   "date_txt": "יום חמישי, 3 בדצמבר",
+   "date": "2026-12-24",
+   "date_txt": "יום חמישי, 24 בדצמבר",
    "day_short": "חמישי",
-   "banners": [],
-   "holiday": false,
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
    "weekend": false,
    "away": {},
    "show_weather": true,
    "kids": {
     "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
      {
       "kind": "event",
       "time": "15:30",
@@ -262,56 +158,132 @@
    }
   },
   {
-   "date": "2026-12-04",
-   "date_txt": "יום שישי, 4 בדצמבר",
+   "date": "2026-12-25",
+   "date_txt": "יום שישי, 25 בדצמבר",
    "day_short": "שישי",
-   "banners": [],
-   "holiday": false,
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
    "weekend": false,
    "away": {},
    "show_weather": true,
    "kids": {
     "ben": [
      {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
       "kind": "event",
-      "time": "16:00",
-      "title": "כדורגל ⚽"
+      "time": "10:35",
+      "title": "טסים לתל אביב ✈️ עם אמא"
      }
     ]
    }
   },
   {
-   "date": "2026-12-05",
-   "date_txt": "שבת, 5 בדצמבר",
+   "date": "2026-12-26",
+   "date_txt": "יום שבת, 26 בדצמבר",
    "day_short": "שבת",
-   "banners": [],
-   "holiday": false,
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
    "weekend": true,
-   "away": {},
-   "show_weather": true,
+   "away": {
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "kids": {
+    "ben": [
+     {
+      "kind": "event",
+      "title": "👨‍👩‍👧‍👦 מפגש משפחה עם ענת רפאלי (בשעה מוקדמת)"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "date_txt": "יום ראשון, 27 בדצמבר",
+   "day_short": "ראשון",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": true,
+   "away": {
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
    "kids": {
     "ben": []
    }
   },
   {
-   "date": "2026-12-06",
-   "date_txt": "יום ראשון, 6 בדצמבר",
-   "day_short": "ראשון",
-   "banners": [],
-   "holiday": false,
-   "weekend": true,
-   "away": {},
-   "show_weather": true,
+   "date": "2026-12-28",
+   "date_txt": "יום שני, 28 בדצמבר",
+   "day_short": "שני",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": false,
+   "away": {
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "kids": {
+    "ben": []
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "date_txt": "יום שלישי, 29 בדצמבר",
+   "day_short": "שלישי",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": false,
+   "away": {
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "kids": {
+    "ben": []
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "date_txt": "יום רביעי, 30 בדצמבר",
+   "day_short": "רביעי",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": false,
+   "away": {
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "kids": {
+    "ben": []
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "date_txt": "יום חמישי, 31 בדצמבר",
+   "day_short": "חמישי",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": false,
+   "away": {
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
    "kids": {
     "ben": []
    }
   }
- ],
- "kid": "ben"
+ ]
 }

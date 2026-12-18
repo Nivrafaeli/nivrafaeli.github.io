@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T19:49:26+01:00",
+ "generated": "2026-12-18T12:45:00+01:00",
  "timezone": "Europe/Berlin",
  "location": {
   "name": "München",
@@ -11,198 +11,8 @@
  "source": "Google Calendar נועם/בן + openholidaysapi.org (DE-BY)",
  "days": [
   {
-   "date": "2026-11-23",
-   "date_txt": "יום שני, 23 בנובמבר",
-   "day_short": "שני",
-   "banners": [],
-   "holiday": false,
-   "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "noam_school": true,
-   "school_start": "08:00",
-   "leave_by": "07:45",
-   "kids": {
-    "noam": [
-     {
-      "kind": "school",
-      "time": "08:00–12:15",
-      "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
-     },
-     {
-      "kind": "after",
-      "title": "הורט 🏠",
-      "loc": "Städt. Hort Dom-Pedro-Platz 2"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מההורט",
-      "icon": "🚗"
-     }
-    ],
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מהגן",
-      "icon": "🚗"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "date_txt": "יום שלישי, 24 בנובמבר",
-   "day_short": "שלישי",
-   "banners": [],
-   "holiday": false,
-   "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "noam_school": true,
-   "school_start": "08:00",
-   "leave_by": "07:45",
-   "kids": {
-    "noam": [
-     {
-      "kind": "school",
-      "time": "08:00–13:00",
-      "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
-     },
-     {
-      "kind": "after",
-      "title": "הורט 🏠",
-      "loc": "Städt. Hort Dom-Pedro-Platz 2"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מההורט",
-      "icon": "🚗"
-     }
-    ],
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מהגן",
-      "icon": "🚗"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "date_txt": "יום רביעי, 25 בנובמבר",
-   "day_short": "רביעי",
-   "banners": [],
-   "holiday": false,
-   "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "noam_school": true,
-   "school_start": "08:00",
-   "leave_by": "07:45",
-   "kids": {
-    "noam": [
-     {
-      "kind": "bring",
-      "title": "להביא היום: בגדי ספורט ומטקה",
-      "icon": "👕🏓"
-     },
-     {
-      "kind": "school",
-      "time": "08:00–13:00",
-      "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
-     },
-     {
-      "kind": "after",
-      "title": "הורט 🏠",
-      "loc": "Städt. Hort Dom-Pedro-Platz 2"
-     },
-     {
-      "kind": "event",
-      "time": "17:00–19:00",
-      "title": "טניס שולחן 🏓"
-     }
-    ],
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מהגן",
-      "icon": "🚗"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "date_txt": "יום חמישי, 26 בנובמבר",
-   "day_short": "חמישי",
-   "banners": [],
-   "holiday": false,
-   "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "noam_school": true,
-   "school_start": "08:00",
-   "leave_by": "07:45",
-   "kids": {
-    "noam": [
-     {
-      "kind": "school",
-      "time": "08:00–12:15",
-      "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
-     },
-     {
-      "kind": "after",
-      "title": "הורט 🏠",
-      "loc": "Städt. Hort Dom-Pedro-Platz 2"
-     },
-     {
-      "kind": "event",
-      "time": "16:00",
-      "title": "כדורגל ⚽"
-     }
-    ],
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "event",
-      "time": "15:30",
-      "title": "קורס סקייטבורד 🛹",
-      "loc": "Skateschule München"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-27",
-   "date_txt": "יום שישי, 27 בנובמבר",
+   "date": "2026-12-18",
+   "date_txt": "יום שישי, 18 בדצמבר",
    "day_short": "שישי",
    "banners": [],
    "holiday": false,
@@ -216,9 +26,9 @@
     "noam": [
      {
       "kind": "school",
-      "time": "08:00–13:00",
       "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
+      "loc": "Grundschule am Dom-Pedro-Platz",
+      "time": "08:00–13:00"
      },
      {
       "kind": "after",
@@ -247,8 +57,8 @@
    }
   },
   {
-   "date": "2026-11-28",
-   "date_txt": "שבת, 28 בנובמבר",
+   "date": "2026-12-19",
+   "date_txt": "יום שבת, 19 בדצמבר",
    "day_short": "שבת",
    "banners": [],
    "holiday": false,
@@ -270,8 +80,8 @@
    }
   },
   {
-   "date": "2026-11-29",
-   "date_txt": "יום ראשון, 29 בנובמבר",
+   "date": "2026-12-20",
+   "date_txt": "יום ראשון, 20 בדצמבר",
    "day_short": "ראשון",
    "banners": [],
    "holiday": false,
@@ -287,8 +97,8 @@
    }
   },
   {
-   "date": "2026-11-30",
-   "date_txt": "יום שני, 30 בנובמבר",
+   "date": "2026-12-21",
+   "date_txt": "יום שני, 21 בדצמבר",
    "day_short": "שני",
    "banners": [],
    "holiday": false,
@@ -302,9 +112,9 @@
     "noam": [
      {
       "kind": "school",
-      "time": "08:00–12:15",
       "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
+      "loc": "Grundschule am Dom-Pedro-Platz",
+      "time": "08:00–12:15"
      },
      {
       "kind": "after",
@@ -333,8 +143,8 @@
    }
   },
   {
-   "date": "2026-12-01",
-   "date_txt": "יום שלישי, 1 בדצמבר",
+   "date": "2026-12-22",
+   "date_txt": "יום שלישי, 22 בדצמבר",
    "day_short": "שלישי",
    "banners": [],
    "holiday": false,
@@ -348,9 +158,9 @@
     "noam": [
      {
       "kind": "school",
-      "time": "08:00–13:00",
       "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
+      "loc": "Grundschule am Dom-Pedro-Platz",
+      "time": "08:00–13:00"
      },
      {
       "kind": "after",
@@ -379,8 +189,8 @@
    }
   },
   {
-   "date": "2026-12-02",
-   "date_txt": "יום רביעי, 2 בדצמבר",
+   "date": "2026-12-23",
+   "date_txt": "יום רביעי, 23 בדצמבר",
    "day_short": "רביעי",
    "banners": [],
    "holiday": false,
@@ -399,9 +209,9 @@
      },
      {
       "kind": "school",
-      "time": "08:00–13:00",
       "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
+      "loc": "Grundschule am Dom-Pedro-Platz",
+      "time": "08:00–13:00"
      },
      {
       "kind": "after",
@@ -430,30 +240,21 @@
    }
   },
   {
-   "date": "2026-12-03",
-   "date_txt": "יום חמישי, 3 בדצמבר",
+   "date": "2026-12-24",
+   "date_txt": "יום חמישי, 24 בדצמבר",
    "day_short": "חמישי",
-   "banners": [],
-   "holiday": false,
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
    "weekend": false,
    "away": {},
    "show_weather": true,
-   "noam_school": true,
-   "school_start": "08:00",
-   "leave_by": "07:45",
+   "noam_school": false,
+   "school_start": null,
+   "leave_by": null,
    "kids": {
     "noam": [
-     {
-      "kind": "school",
-      "time": "08:00–12:15",
-      "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
-     },
-     {
-      "kind": "after",
-      "title": "הורט 🏠",
-      "loc": "Städt. Hort Dom-Pedro-Platz 2"
-     },
      {
       "kind": "event",
       "time": "16:00",
@@ -461,12 +262,6 @@
      }
     ],
     "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
      {
       "kind": "event",
       "time": "15:30",
@@ -477,58 +272,14 @@
    }
   },
   {
-   "date": "2026-12-04",
-   "date_txt": "יום שישי, 4 בדצמבר",
+   "date": "2026-12-25",
+   "date_txt": "יום שישי, 25 בדצמבר",
    "day_short": "שישי",
-   "banners": [],
-   "holiday": false,
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
    "weekend": false,
-   "away": {},
-   "show_weather": true,
-   "noam_school": true,
-   "school_start": "08:00",
-   "leave_by": "07:45",
-   "kids": {
-    "noam": [
-     {
-      "kind": "school",
-      "time": "08:00–13:00",
-      "title": "בית ספר 🏫",
-      "loc": "Grundschule am Dom-Pedro-Platz"
-     },
-     {
-      "kind": "after",
-      "title": "הורט 🏠",
-      "loc": "Städt. Hort Dom-Pedro-Platz 2"
-     },
-     {
-      "kind": "pickup",
-      "title": "איסוף ב-16:00 מההורט",
-      "icon": "🚗"
-     }
-    ],
-    "ben": [
-     {
-      "kind": "school",
-      "time": "08:00–16:00",
-      "title": "גן 🧸",
-      "loc": "Kindergarten Dom Pedro"
-     },
-     {
-      "kind": "event",
-      "time": "16:00",
-      "title": "כדורגל ⚽"
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "date_txt": "שבת, 5 בדצמבר",
-   "day_short": "שבת",
-   "banners": [],
-   "holiday": false,
-   "weekend": true,
    "away": {},
    "show_weather": true,
    "noam_school": false,
@@ -538,22 +289,153 @@
     "noam": [
      {
       "kind": "event",
-      "time": "11:00",
-      "title": "ברייקדאנס 🕺"
+      "time": "10:35",
+      "title": "טסים לתל אביב ✈️ עם אמא"
      }
     ],
+    "ben": [
+     {
+      "kind": "event",
+      "time": "10:35",
+      "title": "טסים לתל אביב ✈️ עם אמא"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "date_txt": "יום שבת, 26 בדצמבר",
+   "day_short": "שבת",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": true,
+   "away": {
+    "noam": "✈️ בישראל",
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "noam_school": false,
+   "school_start": null,
+   "leave_by": null,
+   "kids": {
+    "noam": [
+     {
+      "kind": "event",
+      "title": "👨‍👩‍👧‍👦 מפגש משפחה עם ענת רפאלי (בשעה מוקדמת)"
+     }
+    ],
+    "ben": [
+     {
+      "kind": "event",
+      "title": "👨‍👩‍👧‍👦 מפגש משפחה עם ענת רפאלי (בשעה מוקדמת)"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "date_txt": "יום ראשון, 27 בדצמבר",
+   "day_short": "ראשון",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": true,
+   "away": {
+    "noam": "✈️ בישראל",
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "noam_school": false,
+   "school_start": null,
+   "leave_by": null,
+   "kids": {
+    "noam": [],
     "ben": []
    }
   },
   {
-   "date": "2026-12-06",
-   "date_txt": "יום ראשון, 6 בדצמבר",
-   "day_short": "ראשון",
-   "banners": [],
-   "holiday": false,
-   "weekend": true,
-   "away": {},
-   "show_weather": true,
+   "date": "2026-12-28",
+   "date_txt": "יום שני, 28 בדצמבר",
+   "day_short": "שני",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": false,
+   "away": {
+    "noam": "✈️ בישראל",
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "noam_school": false,
+   "school_start": null,
+   "leave_by": null,
+   "kids": {
+    "noam": [],
+    "ben": []
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "date_txt": "יום שלישי, 29 בדצמבר",
+   "day_short": "שלישי",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": false,
+   "away": {
+    "noam": "✈️ בישראל",
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "noam_school": false,
+   "school_start": null,
+   "leave_by": null,
+   "kids": {
+    "noam": [],
+    "ben": []
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "date_txt": "יום רביעי, 30 בדצמבר",
+   "day_short": "רביעי",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": false,
+   "away": {
+    "noam": "✈️ בישראל",
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
+   "noam_school": false,
+   "school_start": null,
+   "leave_by": null,
+   "kids": {
+    "noam": [],
+    "ben": []
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "date_txt": "יום חמישי, 31 בדצמבר",
+   "day_short": "חמישי",
+   "banners": [
+    "חופשת חג המולד 🎄"
+   ],
+   "holiday": true,
+   "weekend": false,
+   "away": {
+    "noam": "✈️ בישראל",
+    "ben": "✈️ בישראל"
+   },
+   "show_weather": false,
    "noam_school": false,
    "school_start": null,
    "leave_by": null,
